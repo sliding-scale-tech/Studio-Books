@@ -10,9 +10,6 @@ build
 out
 *.tsbuildinfo
 
-# ── Convex generated (recreated by `npx convex dev`) ──────────
-**/convex/_generated/
-
 # ── Environment variables ─────────────────────────────────────
 .env
 .env.*

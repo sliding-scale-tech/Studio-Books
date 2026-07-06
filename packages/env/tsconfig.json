@@ -1,0 +1,3 @@
+{
+  "extends": "@studio-books/config/tsconfig.base.json"
+}

@@ -1,0 +1,65 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules
+.pnp
+.pnp.js
+
+# ── Build outputs ─────────────────────────────────────────────
+dist
+build
+.next
+out
+*.tsbuildinfo
+
+# ── Convex generated (recreated by `npx convex dev`) ──────────
+**/convex/_generated/
+
+# ── Environment variables ─────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.local
+
+# ── Turbo / monorepo cache ────────────────────────────────────
+.turbo
+.nx
+.cache
+
+# ── Deployment / hosting ──────────────────────────────────────
+.vercel
+.netlify
+.wrangler
+.alchemy
+.open-next
+
+# ── IDEs and editors ──────────────────────────────────────────
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea
+*.swp
+*.swo
+*~
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────────────────────
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── Testing ───────────────────────────────────────────────────
+coverage
+.nyc_output
+
+# ── Misc ──────────────────────────────────────────────────────
+*.tgz
+tmp
+temp
